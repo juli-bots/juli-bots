@@ -1,13 +1,5 @@
 <img src="header-v2.svg" width="100%" alt="Julian Prado - Estudiante de Ingeniería Mecatrónica · Universidad Militar Nueva Granada">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1200&color=007A33&center=true&vCenter=true&width=480&lines=Competidor+de+rob%C3%B3tica+%F0%9F%A4%96;Dise%C3%B1o+de+PCBs+y+piezas+3D;Creador+de+contenido+sobre+robots;Si+funciona+a+la+primera%2C+sospecha+%F0%9F%91%80" alt="Texto animado">
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=juli-bots&label=Visitas&color=007a33&style=for-the-badge" alt="Visitas al perfil">
-</p>
-
 <img src="sobre-mi.svg" width="100%" alt="Sobre mí">
 
 Soy competidor de robótica y creador de contenido sobre robots. Desarrollo prototipos robóticos con distintos fines competitivos, desde el diseño de la PCB y las piezas impresas en 3D hasta la programación y las pruebas en pista.
@@ -15,6 +7,13 @@ Soy competidor de robótica y creador de contenido sobre robots. Desarrollo prot
 Me gusta participar en competencias nacionales e internacionales y compartir en mis redes el proceso de cada robot.
 
 Compito con **POLARIS TEAM**, mi equipo de robótica.
+
+```c
+// datos curiosos
+const char* combustible    = "café ☕";
+const char* frase_favorita = "en mi casa sí funcionaba";
+int componentes_quemados   = 404;  // not found... mentira, sí los encontré
+```
 
 <sub><img src="https://flagcdn.com/16x12/co.png" width="16" height="12" alt="Colombia"> Español · <img src="https://flagcdn.com/16x12/us.png" width="16" height="12" alt="EE. UU."> English</sub>
 
@@ -49,6 +48,5 @@ Compito con **POLARIS TEAM**, mi equipo de robótica.
   <img src="https://github-readme-stats.vercel.app/api?username=juli-bots&show_icons=true&bg_color=111111&border_color=004d26&title_color=007a33&icon_color=007a33&text_color=dddddd" height="150" alt="Estadísticas de GitHub">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=juli-bots&layout=compact&bg_color=111111&border_color=004d26&title_color=007a33&text_color=dddddd" height="150" alt="Lenguajes más usados">
 </p>
-
 
 <p align="center"><sub>Julian Prado · POLARIS TEAM</sub></p>
