@@ -1,65 +1,58 @@
-<h1 align="center">Julián Prado</h1>
+<h1 align="center">Julian Prado</h1>
 <p align="center">
-  <b>Mechatronics Engineering student · Robotics · Embedded Systems · PCB Design</b><br>
-  Universidad Militar Nueva Granada — Bogotá, Colombia
+  Estudiante de Ingeniería Mecatrónica · Universidad Militar Nueva Granada
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/TU-USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:TU-CORREO@ejemplo.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.instagram.com/julibots__"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://www.tiktok.com/@julibots__"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"></a>
+  <a href="mailto:julibots.contact@gmail.com"><img src="https://img.shields.io/badge/Correo-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo"></a>
 </p>
 
 ---
 
-### About me
+### Sobre mí
 
-I design and build robots end to end: custom PCBs, embedded firmware and control.
-I lead **POLARIS TEAM**, a competitive robotics team focused on professional line-following robots,
-and I enjoy working where mechanical, electrical and software design meet.
+Soy competidor de robótica y creador de contenido sobre robots. Desarrollo prototipos robóticos con distintos fines competitivos, desde el diseño de la PCB y las piezas impresas en 3D hasta la programación y las pruebas en pista.
 
-- 🔧 Currently working on: **KOKORO**, a line follower on a custom STM32G4 board
-- 🧠 Interested in: FPGA motor control, autonomous racing (F1TENTH-style), swarm robotics
-- 🌎 Languages: Spanish (native), English
+Me gusta participar en competencias nacionales e internacionales y compartir en mis redes el proceso de cada robot.
+
+Compito con **POLARIS TEAM**, mi equipo de robótica.
+
+<sub>🇨🇴 Español · 🇺🇸 English</sub>
 
 ---
 
-### Featured projects
+### Proyectos
 
-| Project | Description | Stack |
+| Proyecto | Descripción | Tecnología |
 |---|---|---|
-| [**KOKORO**](https://github.com/drhoshiki/kokoro) | Line-following robot on a custom PCB: multiplexed line sensors, DRV824x drivers, encoders, suction fan, MPU-6500 IMU, WS2812 LEDs | STM32G431 · C · CubeMX · CMake |
-| [**ROKU**](https://github.com/drhoshiki/roku) | Professional line follower — 108 g, 16× QRE1113 sensor array, 49k RPM coreless motors, centrifugal suction, PD control | ATmega328P · C++ · PCB chassis |
-| [**TangCarro**](https://github.com/drhoshiki/tangcarro) | FPGA robot car: Verilog quadrature encoder decoding, UART Bluetooth control, ToF wall sensing for track racing | Tang Nano 9K (GW1NR-9) · Verilog |
-| [**Multi-rail power board**](https://github.com/drhoshiki/power-distribution-pcb) | 48 V power distribution with 36/24/12/5 V rails, current sensing and CAN bus routing for NEMA 23 servo motors | EasyEDA Pro · CAN |
-| [**WRO EV3**](https://github.com/drhoshiki/wro-ev3) | World Robot Olympiad robot with smooth differential-drive motion (arc moves, velocity blending) | LEGO EV3 · MicroPython |
+| [**Robot WRO 2026**](https://github.com/juli-bots/wro-2026) | Robot para la World Robot Olympiad 2026 | STM32F411RET6 · C/C++ |
+| [**OOGWAY**](https://github.com/juli-bots/oogway) | Robot seguidor de línea sin turbina | ATmega328P-AU · C/C++ |
 
 ---
 
-### Tech stack
+### Stack técnico
 
-**Languages:**
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+**Lenguajes:**
+![C/C++](https://img.shields.io/badge/C/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Verilog](https://img.shields.io/badge/Verilog-555555?style=flat-square)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 
-**Hardware & embedded:**
+**Hardware:**
 ![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
-![FPGA](https://img.shields.io/badge/FPGA-Gowin-6E4C9E?style=flat-square)
-![NVIDIA Jetson](https://img.shields.io/badge/Jetson-76B900?style=flat-square&logo=nvidia&logoColor=white)
 
-**Design tools:**
+**Herramientas de diseño:**
 ![EasyEDA](https://img.shields.io/badge/EasyEDA_Pro-1765F5?style=flat-square)
 ![Fusion 360](https://img.shields.io/badge/Fusion_360-F58220?style=flat-square&logo=autodesk&logoColor=white)
+![Bambu Handy](https://img.shields.io/badge/Bambu_Handy-00AE42?style=flat-square)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=drhoshiki&show_icons=true&hide_border=true&theme=github_dark" height="150" alt="GitHub stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=drhoshiki&layout=compact&hide_border=true&theme=github_dark" height="150" alt="Top languages">
+  <img src="https://github-readme-stats.vercel.app/api?username=juli-bots&show_icons=true&hide_border=true&theme=github_dark" height="150" alt="Estadísticas de GitHub">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=juli-bots&layout=compact&hide_border=true&theme=github_dark" height="150" alt="Lenguajes más usados">
 </p>
