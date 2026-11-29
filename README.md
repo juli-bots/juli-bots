@@ -26,7 +26,7 @@ const char* frase_favorita = "en mi casa sí funcionaba";
 int componentes_quemados   = 404;  // not found... mentira, sí los encontré
 ```
 
-<sub>🇨🇴 Español · 🇺🇸 English</sub>
+<sub><img src="https://flagcdn.com/16x12/co.png" width="16" height="12" alt="Colombia"> Español · <img src="https://flagcdn.com/16x12/us.png" width="16" height="12" alt="EE. UU."> English</sub>
 
 <img src="proyectos.svg" width="100%" alt="Proyectos">
 
@@ -38,20 +38,20 @@ int componentes_quemados   = 404;  // not found... mentira, sí los encontré
 <img src="stack.svg" width="100%" alt="Stack técnico">
 
 **Lenguajes:**
-![C/C++](https://img.shields.io/badge/C/C++-111111?style=flat-square&logo=cplusplus&logoColor=00b34a)
-![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=00b34a)
+![C/C++](https://img.shields.io/badge/C/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 **Hardware:**
-![STM32](https://img.shields.io/badge/STM32-111111?style=flat-square&logo=stmicroelectronics&logoColor=00b34a)
-![ESP32](https://img.shields.io/badge/ESP32-111111?style=flat-square&logo=espressif&logoColor=00b34a)
-![Arduino](https://img.shields.io/badge/Arduino-111111?style=flat-square&logo=arduino&logoColor=00b34a)
+![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
 
 **Herramientas de diseño:**
-![EasyEDA](https://img.shields.io/badge/EasyEDA_Pro-111111?style=flat-square)
-![Fusion 360](https://img.shields.io/badge/Fusion_360-111111?style=flat-square&logo=autodesk&logoColor=00b34a)
-![Bambu Handy](https://img.shields.io/badge/Bambu_Handy-111111?style=flat-square)
-![VS Code](https://img.shields.io/badge/VS_Code-111111?style=flat-square&logo=visualstudiocode&logoColor=00b34a)
-![Git](https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=00b34a)
+![EasyEDA](https://img.shields.io/badge/EasyEDA_Pro-1765F5?style=flat-square)
+![Fusion 360](https://img.shields.io/badge/Fusion_360-F58220?style=flat-square&logo=autodesk&logoColor=white)
+![Bambu Handy](https://img.shields.io/badge/Bambu_Handy-00AE42?style=flat-square)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 <img src="actividad.svg" width="100%" alt="Actividad">
 
@@ -60,8 +60,5 @@ int componentes_quemados   = 404;  // not found... mentira, sí los encontré
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=juli-bots&layout=compact&bg_color=111111&border_color=004d26&title_color=007a33&text_color=dddddd" height="150" alt="Lenguajes más usados">
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/juli-bots/juli-bots/output/github-snake-dark.svg" alt="Serpiente comiéndose mis contribuciones">
-</p>
 
 <p align="center"><sub>Julian Prado · POLARIS TEAM</sub></p>
