@@ -5,9 +5,6 @@
 </p>
 
 <p align="center">
-  <a href="https://www.instagram.com/julibots__"><img src="https://img.shields.io/badge/Instagram-004d26?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-  <a href="https://www.tiktok.com/@julibots__"><img src="https://img.shields.io/badge/TikTok-004d26?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"></a>
-  <a href="mailto:julibots.contact@gmail.com"><img src="https://img.shields.io/badge/Correo-004d26?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo"></a>
   <img src="https://komarev.com/ghpvc/?username=juli-bots&label=Visitas&color=007a33&style=for-the-badge" alt="Visitas al perfil">
 </p>
 
