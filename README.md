@@ -1,4 +1,4 @@
-<img src="header.svg" width="100%" alt="Julian Prado - Estudiante de Ingeniería Mecatrónica · Universidad Militar Nueva Granada">
+<img src="header-v2.svg" width="100%" alt="Julian Prado - Estudiante de Ingeniería Mecatrónica · Universidad Militar Nueva Granada">
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1200&color=007A33&center=true&vCenter=true&width=480&lines=Competidor+de+rob%C3%B3tica+%F0%9F%A4%96;Dise%C3%B1o+de+PCBs+y+piezas+3D;Creador+de+contenido+sobre+robots;Si+funciona+a+la+primera%2C+sospecha+%F0%9F%91%80" alt="Texto animado">
