@@ -12,6 +12,6 @@
   <rect width="1000" height="150" fill="url(#fibra)"/>
   <rect x="0" y="0" width="1000" height="147" fill="#050505" opacity="0.85"/>
   <rect x="0" y="147" width="1000" height="3" fill="#004d26"/>
-  <text x="36" y="72" font-family="Georgia, 'Times New Roman', serif" font-size="50" font-weight="700" font-style="italic" fill="#ffffff">Julian Prado<tspan font-weight="400" dx="6">_<animate attributeName="opacity" values="1;0" dur="1s" calcMode="discrete" repeatCount="indefinite"/></tspan></text>
-  <text x="38" y="112" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#aaaaaa">Estudiante de Ingeniería Mecatrónica · Universidad Militar Nueva Granada</text>
+  <text x="500" y="72" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="50" font-weight="700" font-style="italic" fill="#ffffff">Julian Prado<tspan font-weight="400" dx="6">_<animate attributeName="opacity" values="1;0" dur="1s" calcMode="discrete" repeatCount="indefinite"/></tspan></text>
+  <text x="500" y="112" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="19" fill="#aaaaaa">Estudiante de Ingeniería Mecatrónica · Universidad Militar Nueva Granada</text>
 </svg>
