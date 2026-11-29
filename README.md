@@ -8,13 +8,6 @@ Me gusta participar en competencias nacionales e internacionales y compartir en 
 
 Compito con **POLARIS TEAM**, mi equipo de robótica.
 
-```c
-// datos curiosos
-const char* combustible    = "café ☕";
-const char* frase_favorita = "en mi casa sí funcionaba";
-int componentes_quemados   = 404;  // not found... mentira, sí los encontré
-```
-
 <sub><img src="https://flagcdn.com/16x12/co.png" width="16" height="12" alt="Colombia"> Español · <img src="https://flagcdn.com/16x12/us.png" width="16" height="12" alt="EE. UU."> English</sub>
 
 <img src="proyectos.svg" width="100%" alt="Proyectos">
